@@ -1,0 +1,31 @@
+## Build002
+Build002 V0.01, Release notes & Design remarks
+==============================================
+
+This build focussed on fixing some of the issues found in Build001 and raised a couple of new issues as well. No new features in this build,
+just fixing issues and trying some refactoring.
+
+Very High Level, General design:
+--------------------------------
+
+Two game states, the title screen and the in-game state. Both states are aware of each other and will switch depending on the conditions. 
+
+The level which is spawned by the "in game state" upon activation and features one player and two monster spawners. Each agent (player / monster) has a separate weapon which can be fired by sending messages. If the player dies, the in-game state will switch back to the title screen.
+
+Remarks / Points of cristism.
+-----------------------------
+
+* Not sure what messages have over just getting a reference to a component and calling the desired method. The message approach seems
+to introduce hidden coupling that in more complex situations may not be immediately clear.
+
+* In game states & dynamically spawning the level are cute but ultimately a bad idea because it makes quick game play iteration harder.  Also
+when creating a pre-fab level with pre-fab components, the pre-fab level's pre-fab components will not be updated when these change.
+
+* Weapons work ok, hope that this approach allows for an easy inventory system for both monsters and the player.
+
+Build003 tasks
+--------------
+
+* Fix xxx issues found
+* Remove game states in favor of scenes
+* Add follow-camera 
