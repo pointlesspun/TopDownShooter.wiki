@@ -1,3 +1,13 @@
+##Build003 V0.01, Release notes & Design remarks
+==============================================
+
+More bugfixing / redesign but also introduced a camera which follows the player. The new scene setup made several classes redudant which reduced the code base. Fixing some of the issues was trivial. 
+
+Adding the camera brought up an interesting issue: without context of static objects, and a camera which folows the player with a dead zon, movement is a bit confusing. When the player is near the skulls, the movement of the player is still understandable. When 
+ 
+For the next version a background will be added to give the player's movement context. To see how this works out, some graphics will be added
+to the monsters, bullets and players so the game can be tested with actual people. 
+
 ## Build002
 Build002 V0.01, Release notes & Design remarks
 ==============================================
