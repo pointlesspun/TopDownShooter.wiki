@@ -1,4 +1,26 @@
-##Build003 V0.01, Release notes & Design remarks
+## Build004 V0.01, Release notes & Design remarks
+==============================================
+This build added some basic graphics and animations. None of them have the level of polish required for a commercial game, but for the current stage and target commercial model it should be fine. 
+
+Animations are tricky to deal with in Unity. I'm not entirely this is due to the way Unity has implemented the animation system, but moreso because of the interaction between compiled code and the declarative nature of Animator system.
+The animator offers quite some flexibility but for this type of game, the complexity and  maintainability was easier and better handled in code. 
+
+The solution current implemented requires a basic animator for which the logic is decided in a class (AnimationStateDecisionTree). The outcome is a decision which reflects the available animation states: walk (left / right) backwards / forwards and idle (left / right). Since the monsters and the player share the same animation logic, the animator is shared as well. However, the actual animations graphics are overriden in the AnimationOverrideBehaviour class. 
+
+Next release should include a simple very basic gameloop: 
+
+1 play a level
+2 go to the next level, increase difficulty
+3 goto 1 
+
+For the git cheat sheet.
+### clear local credentials
+`
+git config --local credential.helper ""
+git push origin master
+`
+
+## Build003 V0.01, Release notes & Design remarks
 ==============================================
 
 More bugfixing / redesign but also introduced a camera which follows the player. The new scene setup made several classes redudant which reduced the code base. Fixing some of the issues was trivial. 
