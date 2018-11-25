@@ -1,4 +1,4 @@
-## Build004 V0.01, Release notes & Design remarks
+Build004 V0.01, Release notes & Design remarks
 ==============================================
 This build added some basic graphics and animations. None of them have the level of polish required for a commercial game, but for the current stage and target commercial model it should be fine. 
 
