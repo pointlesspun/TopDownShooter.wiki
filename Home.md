@@ -9,16 +9,14 @@ The solution current implemented requires a basic animator for which the logic i
 
 Next release should include a simple very basic gameloop: 
 
-1 play a level
-2 go to the next level, increase difficulty
-3 goto 1 
+1. play a level
+2. go to the next level, increase difficulty
+3. goto 1 
 
 For the git cheat sheet.
 ### clear local credentials
-`
-git config --local credential.helper ""
-git push origin master
-`
+`git config --local credential.helper ""`
+`git push origin master`
 
 ## Build003 V0.01, Release notes & Design remarks
 ==============================================
