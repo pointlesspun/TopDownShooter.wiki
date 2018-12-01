@@ -1,3 +1,25 @@
+Build005 V0.01, Release notes & Design remarks
+==============================================
+Added a simple game loop in accordance to the planning. 
+
+1. Title screen
+2. Small intro screen which creates the object which persists through the levels (gamestate and the player)
+3. play a level
+4. go to the next level, increase difficulty -or- die and go back to the title screen
+5. goto 3 
+
+This release introduces a couple of concepts:
+
+* Items which drop (according to a drop table) and can be picked up by the player. 
+* Game flow (title->intro->game).
+* Monsters scale per level.
+* Interactive items (stairs to the next level).   
+
+The drop table is a first pass initiative. Whenever a monster dies, it checks for a drop roll. If it succeeds an health item or weapon is spawned and the drop chances are reset. If not the drop chances are increase. This guarantees the player eventually will get items. I'm not sure if this is the right approach though. 
+
+Next release there will be some actual dungeons which grow by level depth.
+
+
 Build004 V0.01, Release notes & Design remarks
 ==============================================
 This build added some basic graphics and animations. None of them have the level of polish required for a commercial game, but for the current stage and target commercial model it should be fine. 
