@@ -1,3 +1,9 @@
+Build006 V0.01, Release notes & Design remarks
+==============================================
+Added random level generation. Interesting exercise which will require some refinement in the future but is a serviceable first step . The process is outlined in the wiki page [building a dungeon](https://github.com/pointlesspun/TopDownShooter/wiki/Building-a-dungeon). 
+
+Next up, adding the monsters back in so it is a game again. Without monsters it's a very boring walking simulator. 
+
 Build005 V0.01, Release notes & Design remarks
 ==============================================
 Added a simple game loop in accordance to the planning. 
